@@ -1,6 +1,6 @@
 Student Name: V.L Rajesh Kumar
 
-Mentor Name : Mrs. Balama , Mr. Vaibhav
+Mentor Name : Mrs. Balamma , Mr. Vaibhav
 
 Week of Internship : 1
 
